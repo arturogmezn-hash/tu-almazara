@@ -1,0 +1,14 @@
+{
+  "origen": "Castilla-La Mancha, España",
+  "descripcion": "Ejemplo para la maqueta. Cada almazara añade sus propios aceites, con su marca y sus datos.",
+  "destacado": true,
+  "eco": false,
+  "imagen": "",
+  "info_extra": "Ejemplo",
+  "nombre": "AOVE Cosecha Temprana (ejemplo)",
+  "categoria": "virgen-extra",
+  "badge": "Cosecha temprana",
+  "vol_min": "Mín. 300 uds.",
+  "formato": "Botella 250 ml",
+  "orden": 5
+}

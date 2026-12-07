@@ -1,0 +1,14 @@
+{
+  "origen": "Castilla-La Mancha, España",
+  "descripcion": "Ejemplo para la maqueta. Cada almazara añade sus propios aceites, con su marca y sus datos.",
+  "destacado": true,
+  "eco": false,
+  "imagen": "",
+  "info_extra": "Ejemplo",
+  "nombre": "AOVE Cornicabra 500ml (ejemplo)",
+  "categoria": "virgen-extra",
+  "badge": "Virgen Extra",
+  "vol_min": "Mín. 500 uds.",
+  "formato": "Embotellado",
+  "orden": 4
+}
