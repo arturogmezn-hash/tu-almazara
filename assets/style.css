@@ -294,3 +294,4 @@ body{font-family:'DM Sans',sans-serif;color:var(--oos-text);background:#fff;}
 @media(max-width:500px){.ta-var-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.ta-reveal{opacity:1;transform:none;transition:none}.ta-var-img img{transform:none}}
 .ta-var-wrap{max-width:1180px;margin:0 auto;padding:0 40px}@media(max-width:600px){.ta-var-wrap{padding:0 20px}}.ta-var-section{background:#f4f6f2}
+.ta-var-section .ta-section-header{display:block}.ta-var-section .ta-section-header h2{font-family:Forum,serif;font-weight:400;font-size:40px;color:#536942;margin:6px 0 10px}.ta-var-section .ta-section-header p{margin:0;color:#4a5a3f}.ta-var-img img{height:100%}
