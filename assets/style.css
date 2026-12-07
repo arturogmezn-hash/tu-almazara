@@ -300,3 +300,5 @@ body{font-family:'DM Sans',sans-serif;color:var(--oos-text);background:#fff;}
 .ta-marca-text h2{font-family:Forum,serif;font-weight:400;font-size:40px;color:#536942;margin:6px 0 14px;line-height:1.15}.ta-marca-text p{color:#4a5a3f;font-size:18px;line-height:1.6;margin:0 0 12px}.ta-marca-text .ta-marca-note{font-size:13px;color:#7a8770}
 .ta-marca-img{margin:0}.ta-marca-img img{width:100%;max-width:460px;display:block;margin:0 auto;border-radius:16px;box-shadow:0 18px 40px rgba(47,61,38,.22)}
 @media(max-width:800px){.ta-marca-grid{grid-template-columns:1fr;gap:28px}.ta-marca-text h2{font-size:32px}}
+.ta-hero-logo{display:block;width:min(260px,70vw);margin:0 auto 28px;background:#fff8e8;border-radius:18px;padding:14px 18px;box-shadow:0 10px 30px rgba(0,0,0,.28)}.ta-hero-logo img{display:block;width:100%;height:auto}
+.ta-marca-logo{width:min(300px,80%);height:auto;display:block;margin:0 0 22px}
