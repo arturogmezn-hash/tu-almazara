@@ -1,14 +1,14 @@
 {
-  "nombre": "AOVE Arbequina Ecológico 500ml",
-  "origen": "Tarragona, España · Embotellado",
-  "categoria": "ecologico",
-  "badge": "Ecológico · BIO EU",
+  "nombre": "AOVE Arbequina Ecológico 500ml (ejemplo)",
+  "origen": "Castilla-La Mancha, España",
+  "descripcion": "Ejemplo para la maqueta. Cada almazara añade sus propios aceites, con su marca y sus datos.",
+  "destacado": true,
   "eco": true,
   "imagen": "",
+  "info_extra": "Ejemplo",
+  "categoria": "ecologico",
+  "badge": "Ecológico",
   "vol_min": "Mín. 500 uds.",
   "formato": "Embotellado",
-  "info_extra": "Marca blanca OK",
-  "descripcion": "Aceite ecológico certificado BIO EU. Perfil suave y afrutado, ideal para mercados gourmet y retail premium. Disponible en formato marca blanca.",
-  "destacado": true,
   "orden": 2
 }

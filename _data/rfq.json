@@ -1,21 +1,22 @@
 {
-  "titulo": "Cuéntanos qué necesitas.\nNosotros conectamos el resto.",
-  "descripcion": "¿No estás seguro qué productor se adapta a tus requisitos? Envía una RFQ abierta y deja que las almazaras verificadas vengan a ti.",
+  "titulo": "Cuéntanos sobre tu almazara o lo que necesitas.\nNosotros conectamos el resto.",
+  "descripcion": "¿Eres una almazara que quiere unirse, o un comprador o distribuidor que busca aceites de Castilla-La Mancha? Escríbenos y te respondemos.",
   "email_destino": "info@tualmazara.com",
   "form_action": "https://formspree.io/f/mnjwaaeg",
   "bullets": [
-    "Respuesta en menos de 48 horas",
-    "Múltiples cotizaciones, una sola solicitud",
-    "Sin compromiso de compra",
-    "Certificaciones incluidas en cada oferta",
-    "Ficha técnica del producto disponible"
+    "Gratis para las almazaras",
+    "Tu marca sigue siendo tuya",
+    "Conectamos con compradores y distribuidores",
+    "En España y en el extranjero",
+    "Sin compromiso de compra"
   ],
   "tipos_producto": [
     "Aceite Virgen Extra",
     "AOVE Ecológico",
     "Aceite Virgen",
     "Mezcla personalizada",
-    "Aceitunas de mesa"
+    "Aceitunas de mesa",
+    "Soy una almazara y quiero unirme"
   ],
   "volumenes": [
     "500 – 5.000 L",
@@ -23,7 +24,7 @@
     "20.000 – 100.000 L",
     "Más de 100.000 L"
   ],
-  "nota_legal": "Al enviar aceptas nuestros términos de uso. Tus datos no se comparten con terceros ajenos a la plataforma.",
-  "msg_exito": "¡Solicitud enviada con éxito!",
-  "desc_exito": "Los productores verificados recibirán tu RFQ y responderán en un plazo máximo de 48 horas en tu email."
+  "nota_legal": "Al enviar aceptas nuestros términos de uso. Tus datos no se comparten con terceros ajenos a la iniciativa.",
+  "msg_exito": "¡Mensaje enviado con éxito!",
+  "desc_exito": "Gracias. Te responderemos por email lo antes posible."
 }

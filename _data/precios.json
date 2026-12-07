@@ -1,55 +1,85 @@
 {
-  "titulo": "Precios simples y transparentes",
+  "titulo": "Qué aporta la iniciativa a las almazaras",
   "planes": [
     {
-      "nombre": "Básico",
+      "nombre": "Visibilidad",
       "precio": "Gratis",
-      "precio_sufijo": "para siempre",
-      "descripcion": "Empieza a recibir consultas sin coste",
-      "destacado": false,
-      "badge": "",
-      "cta_texto": "Empezar gratis",
-      "features": [
-        { "texto": "1 producto publicado",        "incluido": true },
-        { "texto": "Perfil básico de empresa",     "incluido": true },
-        { "texto": "Contacto vía plataforma",      "incluido": true },
-        { "texto": "Recepción de RFQ",             "incluido": true },
-        { "texto": "Badge verificado",             "incluido": false },
-        { "texto": "Analíticas",                   "incluido": false }
-      ]
-    },
-    {
-      "nombre": "Profesional",
-      "precio": "€49",
-      "precio_sufijo": "/ mes",
-      "descripcion": "Para almazaras que apuestan por la exportación",
+      "precio_sufijo": "para unirte",
+      "descripcion": "Tus aceites ante más compradores",
       "destacado": true,
-      "badge": "Más popular",
-      "cta_texto": "Empezar prueba gratuita →",
+      "badge": "Abierto a todas las almazaras",
+      "cta_texto": "Quiero unirme →",
       "features": [
-        { "texto": "Hasta 20 productos publicados",   "incluido": true },
-        { "texto": "Badge verificado + puntuación",   "incluido": true },
-        { "texto": "Prioridad en búsquedas",          "incluido": true },
-        { "texto": "Panel de analíticas",             "incluido": true },
-        { "texto": "Mensajería directa",              "incluido": true },
-        { "texto": "Ficha técnica descargable",       "incluido": true }
+        {
+          "texto": "Gratuito para almazaras pequeñas y medianas",
+          "incluido": true
+        },
+        {
+          "texto": "Tu marca y tu identidad se mantienen",
+          "incluido": true
+        },
+        {
+          "texto": "Presencia en www.OliveOilSpain.com",
+          "incluido": true
+        },
+        {
+          "texto": "Contacto con compradores nacionales e internacionales",
+          "incluido": true
+        },
+        {
+          "texto": "Contacto con distribuidores",
+          "incluido": true
+        },
+        {
+          "texto": "Trabajo unido bajo un mismo techo",
+          "incluido": true
+        }
       ]
     },
     {
-      "nombre": "Empresa",
-      "precio": "A medida",
+      "nombre": "Prestigio",
+      "precio": "Juntos",
       "precio_sufijo": "",
-      "descripcion": "Para cooperativas y grandes exportadores",
+      "descripcion": "Castilla-La Mancha merece reconocimiento",
       "destacado": false,
       "badge": "",
-      "cta_texto": "Hablar con ventas",
+      "cta_texto": "Quiero unirme",
       "features": [
-        { "texto": "Productos ilimitados",             "incluido": true },
-        { "texto": "Posición destacada en homepage",   "incluido": true },
-        { "texto": "Acceso a API",                     "incluido": true },
-        { "texto": "Account manager dedicado",         "incluido": true },
-        { "texto": "Informes de mercado",              "incluido": true },
-        { "texto": "Multi-idioma (ES/EN/DE/FR)",       "incluido": true }
+        {
+          "texto": "Tenemos el producto, la tradición y la calidad",
+          "incluido": true
+        },
+        {
+          "texto": "Una voz compartida para los aceites de la región",
+          "incluido": true
+        },
+        {
+          "texto": "El reconocimiento que se merecen",
+          "incluido": true
+        }
+      ]
+    },
+    {
+      "nombre": "Valor",
+      "precio": "Unión",
+      "precio_sufijo": "",
+      "descripcion": "Lo que la unión hizo en Jaén, también aquí",
+      "destacado": false,
+      "badge": "",
+      "cta_texto": "Quiero unirme",
+      "features": [
+        {
+          "texto": "No inventamos nada: en Jaén la unión de productores beneficia al sector desde hace años",
+          "incluido": true
+        },
+        {
+          "texto": "Nuevas oportunidades comerciales, juntos",
+          "incluido": true
+        },
+        {
+          "texto": "Un beneficio para las almazaras y para el territorio",
+          "incluido": true
+        }
       ]
     }
   ]

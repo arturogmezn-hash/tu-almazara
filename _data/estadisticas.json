@@ -1,8 +1,20 @@
 {
   "items": [
-    { "numero": "340+",   "etiqueta": "Productores verificados" },
-    { "numero": "18",     "etiqueta": "Países compradores" },
-    { "numero": "1.200+", "etiqueta": "Productos listados" },
-    { "numero": "4,8",    "etiqueta": "Puntuación de confianza" }
+    {
+      "numero": "Gratis",
+      "etiqueta": "para todas las almazaras"
+    },
+    {
+      "numero": "Un mismo techo",
+      "etiqueta": "muchas almazaras trabajando unidas"
+    },
+    {
+      "numero": "Tu marca",
+      "etiqueta": "y tu identidad se mantienen"
+    },
+    {
+      "numero": "Mercados",
+      "etiqueta": "compradores y distribuidores nacionales e internacionales"
+    }
   ]
 }

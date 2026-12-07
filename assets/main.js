@@ -92,7 +92,7 @@ function renderProducts(products) {
           ${p.formato ? `<span class="ta-meta-pill">${p.formato}</span>` : ''}
           ${p.info_extra ? `<span class="ta-meta-pill">${p.info_extra}</span>` : ''}
         </div>
-        <button class="ta-product-cta" onclick="document.getElementById('rfq').scrollIntoView({behavior:'smooth'})">Solicitar cotización</button>
+        <button class="ta-product-cta" onclick="document.getElementById('rfq').scrollIntoView({behavior:'smooth'})">Escríbenos</button>
       </div>
     </div>`;
   }).join('');

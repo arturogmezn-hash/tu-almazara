@@ -1,14 +1,14 @@
 {
-  "nombre": "AOVE Premium Picual",
-  "origen": "Jaén, España · Cosecha 2024",
-  "categoria": "virgen-extra",
-  "badge": "Virgen Extra · DOP",
+  "nombre": "AOVE Picual (ejemplo)",
+  "origen": "Castilla-La Mancha, España",
+  "descripcion": "Ejemplo para la maqueta. Cada almazara añade sus propios aceites, con su marca y sus datos.",
+  "destacado": true,
   "eco": false,
   "imagen": "",
+  "info_extra": "Ejemplo",
+  "categoria": "virgen-extra",
+  "badge": "Virgen Extra",
   "vol_min": "Mín. 1.000 L",
   "formato": "Granel / IBC",
-  "info_extra": "CIF disponible",
-  "descripcion": "Aceite de oliva virgen extra con denominación de origen protegida. Extracción en frío en las primeras 24h tras la cosecha. Acidez < 0,3%.",
-  "destacado": true,
   "orden": 1
 }

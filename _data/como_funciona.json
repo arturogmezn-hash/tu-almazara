@@ -1,23 +1,23 @@
 {
-  "titulo": "De la búsqueda al suministro en tres pasos",
+  "titulo": "Cómo funciona Tu Almazara",
   "pasos": [
     {
       "num": "01",
-      "nombre": "Busca",
-      "titulo": "Encuentra el productor adecuado",
-      "desc": "Filtra por variedad, certificación, capacidad de volumen, origen DOP/IGP y tipo de envase. Cada productor es verificado antes de aparecer en la plataforma."
+      "nombre": "Únete",
+      "titulo": "Tu almazara se une, sin coste",
+      "desc": "Las almazaras pequeñas y medianas de Castilla-La Mancha se suman gratis. No sustituimos vuestras marcas ni vuestra identidad: sumamos fuerzas."
     },
     {
       "num": "02",
-      "nombre": "Solicita",
-      "titulo": "Envía una RFQ en 2 minutos",
-      "desc": "Indica volumen, destino, incoterm y plazo. Los productores responden directamente con una cotización personalizada en menos de 48 horas."
+      "nombre": "Conecta",
+      "titulo": "Abrimos la puerta a compradores",
+      "desc": "A través de www.OliveOilSpain.com conectamos a los productores con compradores y distribuidores nacionales e internacionales."
     },
     {
       "num": "03",
-      "nombre": "Opera",
-      "titulo": "Cierra acuerdos con confianza",
-      "desc": "Gestiona la comunicación, documentación y pedidos recurrentes desde tu panel. Construye relaciones estables con proveedores de confianza."
+      "nombre": "Crece",
+      "titulo": "Nuevos mercados, juntos",
+      "desc": "Trabajando unidos bajo un mismo techo creamos oportunidades comerciales que una almazara sola tiene difícil alcanzar, y ayudamos a que vuestros aceites lleguen a nuevos mercados."
     }
   ]
 }

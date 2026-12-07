@@ -22,7 +22,6 @@ collections:
         fields:
           - { label: "Nombre del sitio",        name: nombre_sitio,    widget: string,   default: "Tu Almazara" }
           - { label: "Subtítulo (nav)",          name: subtitulo_nav,   widget: string,   default: "Marketplace B2B" }
-          - { label: "Teléfono de contacto",     name: telefono,        widget: string }
           - { label: "Email de contacto",        name: email,           widget: string }
           - { label: "Dirección (ciudad 1)",     name: ciudad1,         widget: string,   default: "Amsterdam, Países Bajos" }
           - { label: "Dirección (ciudad 2)",     name: ciudad2,         widget: string,   default: "Toledo, España" }
