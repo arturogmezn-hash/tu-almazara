@@ -276,3 +276,21 @@ body{font-family:'DM Sans',sans-serif;color:var(--oos-text);background:#fff;}
 .ta-modal-text p{font-size:16px;line-height:1.75;margin:0 0 14px;color:#4a5a3f;}
 @media(max-width:900px){.ta-news-grid{grid-template-columns:1fr 1fr;}.ta-hero h1{font-size:46px;}}
 @media(max-width:600px){.ta-news-grid{grid-template-columns:1fr;}.ta-hero{min-height:560px;padding:96px 16px 48px;}.ta-hero-inner{padding:32px 18px;border-top-left-radius:28px;}.ta-hero h1{font-size:36px;}.ta-section-title{font-size:30px;}.ta-modal-content{padding:22px 20px 28px;}.ta-modal-img{height:190px;}}
+/* Variedades + animaciones suaves */
+.ta-var-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:28px}
+.ta-var{margin:0;background:#fff;border:1px solid #e3e8dc;border-radius:6px;overflow:hidden}
+.ta-var-img{aspect-ratio:4/5;overflow:hidden}
+.ta-var-img img{width:100%;height:112%;object-fit:cover;display:block;transform:translateY(var(--py,0px));transition:transform .2s linear}
+.ta-var figcaption{padding:14px 16px 16px}
+.ta-var figcaption strong{display:block;font-family:Forum,serif;font-size:22px;color:#536942;font-weight:400}
+.ta-var figcaption small{display:block;font-size:11px;line-height:1.4;color:#6b7a60;margin-top:4px}
+.ta-var figcaption a{color:inherit}
+.ta-reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.ta-reveal.in{opacity:1;transform:none}
+.ta-news-card,.ta-product-card,.ta-card{transition:transform .35s ease,box-shadow .35s ease}
+.ta-news-card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(60,80,40,.14)}
+.ta-hero{background-attachment:scroll}
+@media(max-width:900px){.ta-var-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:500px){.ta-var-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.ta-reveal{opacity:1;transform:none;transition:none}.ta-var-img img{transform:none}}
+.ta-var-wrap{max-width:1180px;margin:0 auto;padding:0 40px}@media(max-width:600px){.ta-var-wrap{padding:0 20px}}.ta-var-section{background:#f4f6f2}

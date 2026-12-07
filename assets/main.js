@@ -372,3 +372,15 @@ async function init() {
 }
 
 document.addEventListener('DOMContentLoaded', init);
+
+/* Animaciones suaves: aparición al hacer scroll y ligero parallax en variedades */
+(function(){
+  const rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const targets=()=>document.querySelectorAll('.ta-reveal,.ta-news-card,.ta-product-card');
+  if(rm||!('IntersectionObserver' in window)){document.querySelectorAll('.ta-reveal').forEach(e=>e.classList.add('in'));return;}
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+  const start=()=>{document.querySelectorAll('.ta-reveal').forEach(e=>io.observe(e));};
+  window.addEventListener('load',()=>setTimeout(start,300));
+  const imgs=()=>document.querySelectorAll('.ta-var-img img');
+  window.addEventListener('scroll',()=>{imgs().forEach(i=>{const r=i.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const p=(r.top+r.height/2-innerHeight/2)/innerHeight;i.style.setProperty('--py',(-p*18)+'px');});},{passive:true});
+})();
