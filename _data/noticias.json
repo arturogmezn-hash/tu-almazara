@@ -1,0 +1,91 @@
+{
+  "titulo": "Noticias y artículos",
+  "descripcion": "Cata, elaboración, etiquetas y novedades de la iniciativa.",
+  "posts": [
+    {
+      "id": "nace-tu-almazara",
+      "fecha": "2026-12-07",
+      "categoria": "Iniciativa",
+      "imagen": "assets/img/campo-ovejas.jpg",
+      "titulo": "Nace Tu Almazara: muchas almazaras, una misma tierra",
+      "resumen": "Una iniciativa gratuita para unir a las almazaras pequeñas y medianas de Castilla-La Mancha.",
+      "texto": [
+        "TU ALMAZARA es una iniciativa gratuita para almazaras. Nace para unir a las almazaras pequeñas y medianas de Castilla-La Mancha y dar más visibilidad, prestigio y valor a sus aceites de oliva.",
+        "No sustituimos las marcas ni la identidad de cada almazara. Sumamos fuerzas y creamos oportunidades comerciales trabajando unidos bajo un mismo techo.",
+        "A través de www.OliveOilSpain.com conectamos a los productores con compradores y distribuidores nacionales e internacionales, para ayudar a que sus aceites lleguen a nuevos mercados.",
+        "No estamos inventando nada. En Jaén, la unión de los productores beneficia al sector desde hace años. ¿Por qué no hacerlo también en Castilla-La Mancha? Tenemos el producto, la tradición y la calidad: es hora de darles el reconocimiento que se merecen.",
+        "Invitamos a las almazaras a unirse y a construir algo que beneficie a las almazaras y al territorio. Muchas almazaras. Una misma tierra. Un objetivo común, un aceite con Tu Alma-Zara."
+      ]
+    },
+    {
+      "id": "como-catar-un-aove",
+      "fecha": "2026-12-05",
+      "categoria": "Cata",
+      "imagen": "assets/img/aceite-mesa.jpg",
+      "titulo": "Cómo catar un aceite de oliva virgen extra en casa",
+      "resumen": "Tres pasos sencillos para aprender a distinguir un buen aceite: oler, probar y fijarse en lo que deja.",
+      "texto": [
+        "Catar un aceite no exige un equipo especial. Basta con un vaso pequeño, un poco de aceite y unos minutos de atención.",
+        "Primero, el aroma. Se pone un chorrito en el vaso, se tapa con la mano para que se concentre el olor y se calienta un momento. Después se acerca la nariz. Un buen aceite recuerda a cosas frescas, como hierba recién cortada, hoja de olivo, tomate verde o fruta.",
+        "Segundo, el sabor. Se toma un sorbo pequeño y se reparte por toda la boca. En un aceite de calidad es normal notar algo de amargor y un picor en la garganta. No son defectos: son señales de frescura.",
+        "Tercero, lo que queda después. Un aceite equilibrado deja una sensación agradable y limpia. Si recuerda a humedad, a moho, a vinagre o a algo rancio, no está en buen estado.",
+        "El color no sirve para juzgar la calidad, y por eso las catas profesionales se hacen en copas oscuras. Lo importante es el olor y el sabor."
+      ]
+    },
+    {
+      "id": "del-olivo-a-la-botella",
+      "fecha": "2026-12-03",
+      "categoria": "Elaboración",
+      "imagen": "assets/img/atardecer-olivar.jpg",
+      "titulo": "Del olivo a la botella: cómo se elabora el aceite",
+      "resumen": "Un recorrido por los pasos principales de la almazara, desde la recogida de la aceituna hasta el envasado.",
+      "texto": [
+        "Todo empieza en el olivar. La aceituna se recoge cuando está en el punto de maduración que busca cada almazara y se lleva al molino lo antes posible, para que no pierda calidad.",
+        "En la almazara se limpia, se lava y se muele hasta formar una pasta. La pasta se bate despacio para que las gotas de aceite se junten. Después se separa el aceite del resto de la aceituna, normalmente con una centrífuga.",
+        "El aceite recién hecho se deja reposar y se guarda en depósitos protegidos de la luz y del aire. Más adelante se filtra y se envasa en botellas, latas, garrafas o a granel, según el cliente.",
+        "La expresión «extracción en frío» tiene un significado concreto: el aceite se obtiene a temperaturas controladas y por debajo de un máximo fijado por la normativa."
+      ]
+    },
+    {
+      "id": "leer-la-etiqueta",
+      "fecha": "2026-12-01",
+      "categoria": "Etiqueta",
+      "imagen": "assets/img/aceitunas.jpg",
+      "titulo": "Cómo leer la etiqueta de un aceite de oliva",
+      "resumen": "Qué mirar en la botella para saber qué estás comprando.",
+      "texto": [
+        "La etiqueta cuenta mucho más de lo que parece. Estas son las cosas en las que conviene fijarse.",
+        "La categoría. «Aceite de oliva virgen extra» y «aceite de oliva virgen» son aceites obtenidos solo por procedimientos mecánicos. La categoría debe aparecer escrita con claridad.",
+        "El origen. La etiqueta indica de dónde proceden las aceitunas y dónde se ha elaborado el aceite. Algunas botellas llevan un sello de denominación de origen o de indicación geográfica protegida.",
+        "La fecha de consumo preferente y el lote. Un aceite se disfruta mejor cuanto más fresco, así que conviene mirar la fecha.",
+        "El envase. Los aceites se conservan mejor en botellas oscuras o en latas, lejos de la luz y del calor."
+      ]
+    },
+    {
+      "id": "cooperar-para-llegar-mas-lejos",
+      "fecha": "2026-11-28",
+      "categoria": "Cooperación",
+      "imagen": "assets/img/hero-olivar.jpg",
+      "titulo": "Cooperar para llegar más lejos",
+      "resumen": "Por qué trabajar unidas ayuda a las almazaras pequeñas y medianas.",
+      "texto": [
+        "Una almazara pequeña hace un aceite excelente, pero llegar a compradores de otros países exige tiempo, contactos y recursos. Trabajando juntas, las almazaras comparten esa carga.",
+        "Cooperar no significa perder la identidad. Cada almazara mantiene su marca, su forma de trabajar y su historia. Lo que se comparte es la visibilidad y las oportunidades.",
+        "En otras zonas productoras de España, la unión de productores ha dado buenos resultados al sector desde hace años. La idea de Tu Almazara es dar ese mismo paso en Castilla-La Mancha."
+      ]
+    },
+    {
+      "id": "olivar-de-castilla-la-mancha",
+      "fecha": "2026-11-25",
+      "categoria": "Territorio",
+      "imagen": "assets/img/toledo.jpg",
+      "titulo": "El olivar de Castilla-La Mancha",
+      "resumen": "Una tierra de olivos, pueblos y almazaras con mucha tradición.",
+      "texto": [
+        "Castilla-La Mancha es tierra de olivos. En sus campos conviven olivares antiguos, almazaras familiares y pueblos que llevan generaciones cuidando el aceite.",
+        "Entre las variedades que se cultivan en la región está la cornicabra, muy ligada a la zona de Toledo y Ciudad Real, junto a otras como la arbequina o la picual. Cada variedad da aceites con carácter propio.",
+        "Ese patrimonio merece más visibilidad. Con Tu Almazara queremos que los aceites de la región lleguen a más mesas y que el territorio reciba el reconocimiento que se merece."
+      ]
+    }
+  ]
+}

@@ -204,7 +204,7 @@ function renderGeneral(d) {
   if (!d) return;
   const titleEl = document.getElementById('page-title');
   const descEl = document.getElementById('page-desc');
-  if (titleEl) titleEl.textContent = `${d.nombre_sitio} — Marketplace B2B de Aceite de Oliva`;
+  if (titleEl) titleEl.textContent = `${d.nombre_sitio} — Muchas almazaras. Una misma tierra.`;
   if (descEl) descEl.content = d.meta_desc || '';
   setText('nav-logo', d.nombre_sitio);
   setText('nav-sub', d.subtitulo_nav);
@@ -294,9 +294,54 @@ async function loadProducts() {
   return all.filter(Boolean);
 }
 
+
+// ── NOTICIAS ──────────────────────────────────────────────
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function fmtDate(iso){
+  const meses=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+  const p=String(iso||'').split('-'); if(p.length<3) return '';
+  return `${parseInt(p[2],10)} de ${meses[parseInt(p[1],10)-1]} de ${p[0]}`;
+}
+let NEWS_POSTS=[];
+function renderNews(d){
+  if(!d||!d.posts) return;
+  NEWS_POSTS=[...d.posts].sort((a,b)=>String(b.fecha).localeCompare(String(a.fecha)));
+  setText('news-title', d.titulo); setText('news-desc', d.descripcion);
+  set('news-grid', NEWS_POSTS.map((p,i)=>`
+    <article class="ta-news-card" tabindex="0" role="button" data-i="${i}">
+      <div class="ta-news-img" style="background-image:url('${esc(p.imagen)}')" role="img" aria-label="${esc(p.titulo)}"></div>
+      <div class="ta-news-body">
+        <div class="ta-news-meta"><span class="ta-news-cat">${esc(p.categoria)}</span><span>${esc(fmtDate(p.fecha))}</span></div>
+        <h3>${esc(p.titulo)}</h3>
+        <p>${esc(p.resumen)}</p>
+        <span class="ta-news-more">Leer más →</span>
+      </div>
+    </article>`).join(''));
+  document.querySelectorAll('.ta-news-card').forEach(c=>{
+    const open=()=>openPost(parseInt(c.dataset.i,10));
+    c.addEventListener('click',open);
+    c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+  });
+}
+function openPost(i){
+  const p=NEWS_POSTS[i]; if(!p) return;
+  const box=document.getElementById('news-modal'); if(!box) return;
+  box.querySelector('.ta-modal-img').style.backgroundImage=`url('${p.imagen}')`;
+  box.querySelector('.ta-modal-meta').textContent=`${p.categoria} · ${fmtDate(p.fecha)}`;
+  box.querySelector('h3').textContent=p.titulo;
+  box.querySelector('.ta-modal-text').innerHTML=(p.texto||[]).map(t=>`<p>${esc(t)}</p>`).join('');
+  box.classList.add('open'); document.body.style.overflow='hidden';
+}
+function closePost(){const b=document.getElementById('news-modal'); if(b){b.classList.remove('open');document.body.style.overflow='';}}
+function initNewsModal(){
+  const b=document.getElementById('news-modal'); if(!b) return;
+  b.addEventListener('click',e=>{if(e.target===b||e.target.classList.contains('ta-modal-close')) closePost();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape') closePost();});
+}
+
 // ── INIT PRINCIPAL ────────────────────────────────────────
 async function init() {
-  const [general, hero, stats, how, trust, rfq, precios, cta, products] = await Promise.all([
+  const [general, hero, stats, how, trust, rfq, precios, cta, products, noticias] = await Promise.all([
     loadJSON('_data/general.json'),
     loadJSON('_data/hero.json'),
     loadJSON('_data/estadisticas.json'),
@@ -305,7 +350,8 @@ async function init() {
     loadJSON('_data/rfq.json'),
     loadJSON('_data/precios.json'),
     loadJSON('_data/cta_final.json'),
-    loadProducts()
+    loadProducts(),
+    loadJSON('_data/noticias.json')
   ]);
 
   renderGeneral(general);
@@ -317,6 +363,8 @@ async function init() {
   renderRFQ(rfq);
   renderPrecios(precios);
   renderCTA(cta);
+  renderNews(noticias);
+  initNewsModal();
 
   initFilters();
   initMobileMenu();
