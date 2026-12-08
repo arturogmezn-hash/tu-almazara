@@ -2,7 +2,7 @@
   "titulo": "Cuéntanos sobre tu almazara o lo que necesitas.\nNosotros conectamos el resto.",
   "descripcion": "¿Eres una almazara que quiere unirse, o un comprador o distribuidor que busca aceites de Castilla-La Mancha? Escríbenos y te respondemos.",
   "email_destino": "arturo@oliveoilspain.com",
-  "form_action": "https://formspree.io/f/mnjwaaeg",
+  "form_action": "https://api.web3forms.com/submit",
   "bullets": [
     "Gratis para las almazaras",
     "Tu marca sigue siendo tuya",
@@ -26,5 +26,6 @@
   ],
   "nota_legal": "Al enviar aceptas nuestros términos de uso. Tus datos no se comparten con terceros ajenos a la iniciativa.",
   "msg_exito": "¡Mensaje enviado con éxito!",
-  "desc_exito": "Gracias. Te responderemos por email lo antes posible."
+  "desc_exito": "Gracias. Te responderemos por email lo antes posible.",
+  "access_key": "d33dac43-4ba4-48ef-96db-f46fc1ace95a"
 }

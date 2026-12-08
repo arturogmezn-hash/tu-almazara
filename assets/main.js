@@ -166,6 +166,11 @@ function renderRFQ(d) {
   const form = document.getElementById('rfqForm');
   if (form && d.form_action && d.form_action !== 'https://formspree.io/f/TUCODIGO') {
     form.action = d.form_action;
+    if (d.access_key && !form.querySelector('[name=access_key]')) {
+      [['access_key', d.access_key], ['subject', 'Nuevo mensaje desde tualmazara.com'], ['from_name', 'tualmazara.com']].forEach(([n, v]) => {
+        const i = document.createElement('input'); i.type = 'hidden'; i.name = n; i.value = v; form.appendChild(i);
+      });
+    }
     form.method = 'POST';
   }
 }
