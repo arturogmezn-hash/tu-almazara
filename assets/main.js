@@ -166,6 +166,7 @@ function renderRFQ(d) {
   const form = document.getElementById('rfqForm');
   if (form && d.form_action && d.form_action !== 'https://formspree.io/f/TUCODIGO') {
     form.action = d.form_action;
+    if (d.access_key_2) form.dataset.key2 = d.access_key_2;
     if (d.access_key && !form.querySelector('[name=access_key]')) {
       [['access_key', d.access_key], ['subject', 'Nuevo mensaje desde tualmazara.com'], ['from_name', 'tualmazara.com']].forEach(([n, v]) => {
         const i = document.createElement('input'); i.type = 'hidden'; i.name = n; i.value = v; form.appendChild(i);
@@ -267,7 +268,14 @@ function initForm() {
     e.preventDefault();
     const data = new FormData(form);
     try {
-      const res = await fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+      const sends = [fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } })];
+      if (form.dataset.key2) {
+        const data2 = new FormData(form);
+        data2.set('access_key', form.dataset.key2);
+        sends.push(fetch(form.action, { method: 'POST', body: data2, headers: { Accept: 'application/json' } }));
+      }
+      const results = await Promise.allSettled(sends);
+      const res = { ok: results.some(r => r.status === 'fulfilled' && r.value.ok) };
       if (res.ok) {
         form.style.display = 'none';
         if (success) success.style.display = 'block';
