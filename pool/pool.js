@@ -57,6 +57,7 @@
   function calc() {
     const item=catalog?.[mode]?.[Number(format.value)];
     const selected=$('selected-format');selected.hidden=!item;selected.textContent=item?item.label:'';
+    $('compare-list').querySelectorAll('button').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.format===format.value)));
     const n=qty.valueAsNumber;
     const bad=!item||!Number.isSafeInteger(n)||n<1||n>99999||!qty.validity.valid;
     qtyError.textContent=item&&bad?'Introduce entre 1 y 99.999 unidades, sin decimales.':'';
@@ -75,9 +76,9 @@
       const li=document.createElement('li'), button=document.createElement('button');
       const name=document.createElement('span'), price=document.createElement('strong');
       name.textContent=row.label;price.textContent=perLiter(row);
-      button.type='button';button.append(name,price);
+      button.type='button';button.dataset.format=String(i);button.append(name,price);
       button.setAttribute('aria-label',`${row.label}, ${perLiter(row)}. Elegir formato`);
-      button.addEventListener('click',()=>{format.value=String(i);calc();format.focus();});
+      button.addEventListener('click',()=>{format.value=String(i);calc();});
       li.append(button);return li;
     }));
     calc();
@@ -140,9 +141,5 @@
     updateBasis();updateOptions();
   }
   $('reset').addEventListener('click',()=>{notice.hidden=true;restore();$('csv-upload').focus();});
-  $('main').querySelector('.jump-calc').addEventListener('click',event=>{
-    if (event.metaKey||event.ctrlKey||event.shiftKey||event.altKey) return;
-    event.preventDefault();$('calculadora').scrollIntoView({block:'start'});$('calculadora').focus({preventScroll:true});
-  });
   show(modeFromHash());restore();
 })();

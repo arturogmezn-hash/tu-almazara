@@ -7,7 +7,7 @@
 <title>Pool de aceite de oliva | Tu Almazara</title>
 <meta name="description" content="Calcula un precio orientativo de aceite de oliva por formato y volumen, para empresas y consumidores.">
 <link rel="icon" href="assets/favicon.png">
-<link rel="stylesheet" href="pool.css">
+<link rel="stylesheet" href="pool.css?v=mobile-2">
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
@@ -31,8 +31,30 @@
     <a href="#empresas" id="nav-empresas" class="audience" aria-current="page"><span class="audience-index">01</span><span><strong>Empresas</strong><small>Almazaras y compradores profesionales</small></span><span class="audience-arrow" aria-hidden="true">↗</span></a>
     <a href="#consumidores" id="nav-consumidores" class="audience"><span class="audience-index">02</span><span><strong>Consumidores</strong><small>Para casa o compras en grupo</small></span><span class="audience-arrow" aria-hidden="true">↗</span></a>
   </nav>
-  <a class="jump-calc" href="#calculadora">Ir a la calculadora <span aria-hidden="true">↓</span></a>
   <div class="content-grid">
+    <section class="calculator" id="calculadora" aria-labelledby="calc-title" tabindex="-1">
+      <div class="calc-head">
+        <div><p class="eyebrow" id="calc-audience">Empresas</p><h2 id="calc-title">Calculadora de precios</h2></div>
+        <span class="demo">Estimación</span>
+      </div>
+      <p class="calc-note" id="calc-basis">Precios de ejemplo, sin IVA ni envío.</p>
+      <details class="next-step price-model"><summary>Cómo se estiman los precios</summary><p>Referencia: <a href="https://www.asajajaen.com/precio-del-aceite" target="_blank" rel="noopener noreferrer">ASAJA Jaén / POOLred</a>, virgen extra en origen (España), del 3 al 9 de diciembre de 2026: 3,018 €/kg. Equivale a unos 2,76 €/L con densidad estimada de 0,915 kg/L. Al granel añadimos un 8 % para empresas o un 15 % para consumidores, más envase y manipulación. En consumidores se simula una venta en España con IVA del 4 %. No incluye envío. Son ejemplos, no una cotización en directo.</p></details>
+      <div class="inputs">
+        <label for="format">Formato<select id="format" aria-describedby="calc-basis selected-format"></select><span id="selected-format" class="selected-format" hidden></span></label>
+        <label for="quantity" class="quantity-label">Unidades<input id="quantity" type="number" value="1" min="1" max="99999" step="1" inputmode="numeric" aria-describedby="calc-basis"></label>
+      </div>
+      <p class="field-error" role="status" id="qty-error" hidden></p>
+      <div class="result" id="result" aria-live="polite" aria-atomic="true">
+        <div class="calc-stats"><p><span>Volumen total</span><strong id="total-liters">—</strong></p><p><span>Precio por litro</span><strong id="per-liter">—</strong></p></div>
+        <p class="total"><span><strong>Coste estimado</strong><small>Sin envío · No es una oferta.</small></span><strong id="total-price">—</strong></p>
+      </div>
+      <p class="direct-quote">Para una oferta en firme, <a href="https://tualmazara.com/#rfq" target="_blank" rel="noopener noreferrer">contáctanos directamente</a>.</p>
+      <p class="catalog-status" id="catalog-status" role="status" hidden></p>
+      <details class="comparison" id="compare" hidden>
+        <summary>Comparar formatos por litro</summary>
+        <ul class="comparison-list" id="compare-list"></ul>
+      </details>
+    </section>
     <section class="overview" id="empresas" aria-labelledby="title-business">
       <p class="eyebrow">Para empresas</p>
       <h2 id="title-business">Tu aceite, con tu marca</h2>
@@ -53,30 +75,6 @@
       </ul>
       <details class="next-step"><summary>Qué incluye el cálculo</summary><p>Solo el aceite. La disponibilidad y el coste de envío se confirmarían antes de hacer un pedido.</p></details>
     </section>
-    <section class="calculator" id="calculadora" aria-labelledby="calc-title" tabindex="-1">
-      <div class="calc-head">
-        <div><p class="eyebrow" id="calc-audience">Empresas</p><h2 id="calc-title">Calculadora de precios</h2></div>
-        <span class="demo">Estimación</span>
-      </div>
-      <p class="calc-note" id="calc-basis">Precios de ejemplo, sin IVA ni envío.</p>
-      <details class="next-step price-model"><summary>Cómo se estiman los precios</summary><p>Referencia: <a href="https://www.asajajaen.com/precio-del-aceite" target="_blank" rel="noopener noreferrer">ASAJA Jaén / POOLred</a>, virgen extra en origen (España), del 3 al 9 de diciembre de 2026: 3,018 €/kg. Equivale a unos 2,76 €/L con densidad estimada de 0,915 kg/L. Al granel añadimos un 8 % para empresas o un 15 % para consumidores, más envase y manipulación. En consumidores se simula una venta en España con IVA del 4 %. No incluye envío. Son ejemplos, no una cotización en directo.</p></details>
-      <div class="inputs">
-        <label for="format">Formato<select id="format" aria-describedby="calc-basis"></select></label>
-        <label for="quantity" class="quantity-label">Unidades<input id="quantity" type="number" value="1" min="1" max="99999" step="1" inputmode="numeric" aria-describedby="calc-basis"></label>
-      </div>
-      <p id="selected-format" class="selected-format" hidden></p>
-      <p class="field-error" role="status" id="qty-error" hidden></p>
-      <div class="result" id="result" aria-live="polite" aria-atomic="true">
-        <div class="calc-stats"><p><span>Volumen total</span><strong id="total-liters">—</strong></p><p><span>Precio por litro</span><strong id="per-liter">—</strong></p></div>
-        <p class="total"><span><strong>Coste estimado</strong><small>Sin envío · No es una oferta.</small></span><strong id="total-price">—</strong></p>
-      </div>
-      <p class="direct-quote">Para una oferta en firme, <a href="https://tualmazara.com/#rfq" target="_blank" rel="noopener noreferrer">contáctanos directamente</a>.</p>
-      <p class="catalog-status" id="catalog-status" role="status" hidden></p>
-      <details class="comparison" id="compare" hidden>
-        <summary>Comparar formatos por litro</summary>
-        <ul class="comparison-list" id="compare-list"></ul>
-      </details>
-    </section>
   </div>
   <details class="update">
     <summary>Probar con un CSV de Excel</summary>
@@ -90,6 +88,6 @@
   </details>
 </main>
 <footer class="site-footer"><div class="wrap"><span class="brand">Tu Almazara</span><p>Calculadora orientativa · No admite pedidos</p><a href="https://tualmazara.com/">Ir a tualmazara.com ↗</a></div></footer>
-<script src="pool.js"></script>
+<script src="pool.js?v=mobile-2"></script>
 </body>
 </html>
