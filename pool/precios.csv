@@ -1,0 +1,18 @@
+vista;formato;litros_unidad;eur_unidad
+empresas;Caja de 6 botellas de cristal de 1 L;6;25,27
+empresas;Caja de 12 botellas de cristal de 250 mL;3,00;18,31
+empresas;Caja de 12 botellas de cristal de 500 mL;6,0;29,20
+empresas;Caja de 6 botellas de cristal de 750 mL;4,50;20,14
+empresas;Caja de 4 latas de 2,5 L;10,0;37,87
+empresas;Caja de 3 latas de 5 L;15;53,04
+empresas;Caja de 3 garrafas de 5 L;15;50,94
+empresas;IBC de 1000 L (granel);1000;3267,39
+empresas;Flexitank de 24 000 L (granel);24000;71577,30
+consumidores;Botella de cristal de 500 mL;0,5;2,88
+consumidores;Botella de cristal de 250 mL;0,25;1,90
+consumidores;Botella de cristal de 750 mL;0,75;3,85
+consumidores;Botella de cristal de 1 L;1;4,79
+consumidores;Lata de 2,5 L;2,5;10,49
+consumidores;Lata de 5 L;5;19,53
+consumidores;Garrafa de 3 L;3;11,73
+consumidores;Garrafa de 5 L;5;18,80
