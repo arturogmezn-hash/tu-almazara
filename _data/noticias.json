@@ -3,6 +3,48 @@
   "descripcion": "Cata, elaboración, etiquetas y novedades de la iniciativa.",
   "posts": [
     {
+      "id": "santa-justina-se-une",
+      "fecha": "2026-12-14",
+      "categoria": "Iniciativa",
+      "imagen": "assets/img/noticia-santa-justina.jpg",
+      "titulo": "La Cooperativa Santa Justina se une a Tu Almazara",
+      "resumen": "La almazara de Carmena (Toledo), con más de 60 años de historia, se suma a la iniciativa.",
+      "texto": [
+        "La Cooperativa Santa Justina, de Carmena (Toledo), se ha unido a Tu Almazara. Es una almazara con historia: nació en 1963 y hoy trabaja con unos 180 socios de Carmena y de los pueblos de alrededor.",
+        "En sus instalaciones se muelen sobre todo aceitunas de las variedades cornicabra y picual, dos señas de identidad de esta tierra. En los últimos años la cooperativa ha modernizado su maquinaria de limpieza y lavado y sus depósitos de almacenamiento.",
+        "Como todas las almazaras de Tu Almazara, Santa Justina mantiene su marca, su nombre y su forma de trabajar. Lo que comparte es la visibilidad y las oportunidades que da trabajar unidos.",
+        "Cada almazara que se suma hace más fuerte a la iniciativa. Damos la bienvenida a Santa Justina y seguimos trabajando para que se unan muchas más. Muchas almazaras. Una misma tierra."
+      ]
+    },
+    {
+      "id": "ocho-villas-se-une",
+      "fecha": "2026-12-14",
+      "categoria": "Iniciativa",
+      "imagen": "assets/img/noticia-ocho-villas.jpg",
+      "titulo": "La Cooperativa Ocho Villas también se une a Tu Almazara",
+      "resumen": "La almazara de Erustes (Toledo), fundada en 1989, suma su aceite a la iniciativa.",
+      "texto": [
+        "La Cooperativa Ocho Villas, de Erustes (Toledo), se ha unido a Tu Almazara. Tras la incorporación de Santa Justina, la iniciativa sigue creciendo.",
+        "Ocho Villas nació en 1989 y elabora aceite de oliva con la aceituna de Erustes y su comarca, en el corazón del olivar toledano.",
+        "Como todas las almazaras de Tu Almazara, Ocho Villas mantiene su marca, su nombre y su forma de trabajar. Lo que comparte es la visibilidad y las oportunidades que da trabajar unidos.",
+        "Cada almazara que se suma hace más fuerte al grupo. Damos la bienvenida a Ocho Villas. Muchas almazaras. Una misma tierra."
+      ]
+    },
+    {
+      "id": "aceites-frutas-cebolla-se-une",
+      "fecha": "2026-12-14",
+      "categoria": "Iniciativa",
+      "imagen": "assets/img/noticia-cebolla.jpg",
+      "titulo": "Aceites y Frutas de Cebolla se une a Tu Almazara",
+      "resumen": "La cooperativa de Cebolla (Toledo), con más de 700 socios en el valle del Tajo, se suma a la iniciativa.",
+      "texto": [
+        "La Cooperativa Aceites y Frutas de Cebolla, en Cebolla (Toledo), se ha unido a Tu Almazara. Santa Justina (Carmena), Ocho Villas (Erustes) y Aceites y Frutas de Cebolla se suman a la iniciativa en una sola jornada.",
+        "La cooperativa nació de la unión de un pequeño grupo de agricultores de Cebolla en los años 60 y hoy reúne a más de 700 socios, con sus fincas en el corazón del valle del Tajo.",
+        "Además de su aceite de oliva virgen extra, la cooperativa es conocida por sus higos Cuello de Dama y sus ciruelas Claudia, dos productos con mucha tradición en la zona.",
+        "Como todas las almazaras de Tu Almazara, mantiene su marca, su nombre y su forma de trabajar. Damos la bienvenida a Aceites y Frutas de Cebolla. Muchas almazaras. Una misma tierra."
+      ]
+    },
+    {
       "id": "nace-tu-almazara",
       "fecha": "2026-12-07",
       "categoria": "Iniciativa",

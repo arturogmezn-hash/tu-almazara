@@ -352,9 +352,24 @@ function initNewsModal(){
   document.addEventListener('keydown',e=>{if(e.key==='Escape') closePost();});
 }
 
+function renderSocios(d) {
+  if (!d) return;
+  setText('socios-title', d.titulo);
+  setText('socios-desc', d.descripcion);
+  if (d.items) {
+    set('socios-grid', d.items.map(it =>
+      `<div class="ta-socio-card">
+        <div class="ta-socio-name">${esc(it.nombre)}</div>
+        <div class="ta-socio-lugar">${esc(it.lugar)}</div>
+        <div class="ta-socio-detalle">${esc(it.detalle)}</div>
+      </div>`
+    ).join(''));
+  }
+}
+
 // ── INIT PRINCIPAL ────────────────────────────────────────
 async function init() {
-  const [general, hero, stats, how, trust, rfq, precios, cta, products, noticias] = await Promise.all([
+  const [general, hero, stats, how, trust, rfq, precios, cta, products, noticias, socios] = await Promise.all([
     loadJSON('_data/general.json'),
     loadJSON('_data/hero.json'),
     loadJSON('_data/estadisticas.json'),
@@ -364,7 +379,8 @@ async function init() {
     loadJSON('_data/precios.json'),
     loadJSON('_data/cta_final.json'),
     loadProducts(),
-    loadJSON('_data/noticias.json')
+    loadJSON('_data/noticias.json'),
+    loadJSON('_data/socios.json')
   ]);
 
   renderGeneral(general);
@@ -377,6 +393,7 @@ async function init() {
   renderPrecios(precios);
   renderCTA(cta);
   renderNews(noticias);
+  renderSocios(socios);
   initNewsModal();
 
   initFilters();

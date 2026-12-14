@@ -1,0 +1,21 @@
+{
+  "titulo": "Socios colaboradores",
+  "descripcion": "Almazaras de Castilla-La Mancha que ya forman parte de la iniciativa.",
+  "items": [
+    {
+      "nombre": "Cooperativa Santa Justina",
+      "lugar": "Carmena (Toledo)",
+      "detalle": "Almazara fundada en 1963. Elabora aceite de las variedades Cornicabra y Picual."
+    },
+    {
+      "nombre": "Cooperativa Ocho Villas",
+      "lugar": "Erustes (Toledo)",
+      "detalle": "Almazara constituida en 1989, en el corazón del olivar toledano."
+    },
+    {
+      "nombre": "Aceites y Frutas de Cebolla",
+      "lugar": "Cebolla (Toledo)",
+      "detalle": "Cooperativa con más de 700 socios, con sus fincas en el valle del Tajo."
+    }
+  ]
+}
