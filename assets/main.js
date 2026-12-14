@@ -414,3 +414,67 @@ document.addEventListener('DOMContentLoaded', init);
   const imgs=()=>document.querySelectorAll('.ta-var-img img');
   window.addEventListener('scroll',()=>{imgs().forEach(i=>{const r=i.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const p=(r.top+r.height/2-innerHeight/2)/innerHeight;i.style.setProperty('--py',(-p*18)+'px');});},{passive:true});
 })();
+
+window.arturoStickyNav={"header": ".ta-nav", "panel": "#mobileMenu"};
+(() => {
+  const start = () => {
+    const root = document.documentElement;
+    const config = window.arturoStickyNav;
+    if (!config) return;
+    const mobile = matchMedia(config.mobile || '(max-width: 767px)');
+    const header = () => [...document.querySelectorAll(config.header)].find(n => n.getBoundingClientRect().height > 0);
+    let spacer, logo, timer = 0;
+    const gap = 10;
+    function update() {
+      const nav = header();
+      if (!nav) return;
+      const active = (!config.onlyMobile || mobile.matches) && scrollY > (config.threshold || 2);
+      const was = root.classList.contains('tt-menu-preview');
+      if (active && !was && config.reserve && !['absolute','fixed'].includes(getComputedStyle(nav).position)) {
+        spacer ||= document.createElement('div');
+        spacer.setAttribute('aria-hidden','true');
+        spacer.style.height = `${nav.getBoundingClientRect().height}px`;
+        if (nav.nextSibling !== spacer) nav.after(spacer);
+      }
+      if (config.logo && active && !logo) {
+        const source = document.querySelector(config.logo)?.closest('a');
+        if (source) {
+          logo = source.cloneNode(true);
+          logo.className = 'tt-menu-brand';
+          logo.setAttribute('aria-label','Tapas Trading home');
+          nav.append(logo);
+        }
+      }
+      root.classList.toggle('tt-menu-preview', active);
+      if (spacer) spacer.hidden = !active;
+      if (logo) logo.hidden = !active;
+      if (active) root.style.scrollPaddingTop = `${Math.ceil(nav.getBoundingClientRect().height) + gap}px`;
+      else root.style.removeProperty('scroll-padding-top');
+    }
+    function ensureVisible(el, fromFocus = false) {
+      update();
+      const nav=header();
+      if (!nav || !root.classList.contains('tt-menu-preview') || !el?.isConnected || nav.contains(el) || el.contains(nav) || el.matches('.skip-link, .screen-reader-shortcut') || (config.panel && el.closest(config.panel))) return;
+      const edge=nav.getBoundingClientRect().bottom+gap;
+      let rect=el.getBoundingClientRect();
+      if (fromFocus && rect.height && (rect.top < edge || rect.bottom > innerHeight - gap)) {
+        el.scrollIntoView({block:'nearest',inline:'nearest',behavior:'instant'});
+        rect=el.getBoundingClientRect();
+      }
+      if (rect.height && rect.top < edge && (fromFocus || rect.top >= -Math.max(rect.height, 48))) window.scrollBy({top:rect.top-edge,behavior:'instant'});
+    }
+    function checkHash() {
+      if (!location.hash || location.hash === '#') return;
+      let id; try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+      clearTimeout(timer);
+      timer=setTimeout(() => ensureVisible(document.getElementById(id)), 520);
+    }
+    addEventListener('scroll',update,{passive:true});
+    addEventListener('resize',update,{passive:true});
+    addEventListener('hashchange',checkHash);
+    addEventListener('pageshow',checkHash);
+    document.addEventListener('focusin',e=>requestAnimationFrame(()=>requestAnimationFrame(()=>{if(document.activeElement===e.target)ensureVisible(e.target,true)})));
+    update(); checkHash();
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded',start,{once:true}); else start();
+})();

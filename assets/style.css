@@ -311,3 +311,7 @@ body{font-family:'DM Sans',sans-serif;color:var(--oos-text);background:#fff;}
 .ta-marca-logo{width:min(300px,80%);height:auto;display:block;margin:0 0 22px}
 
 .ta-market-line{margin:10px 0 0;color:#4a5a3f;font-size:17px;max-width:620px}
+
+/* Keep navigation visible while scrolling */
+html.tt-menu-preview .ta-nav{position:fixed!important;inset:0 0 auto!important;z-index:10001;background:#f9f7ee;box-shadow:0 3px 16px #0002}html.tt-menu-preview .ta-nav a:not(.btn-nav-primary){color:#203325}html.tt-menu-preview .ta-hamburger{color:#203325}html.tt-menu-preview .ta-hamburger span{background:#203325}html.tt-menu-preview .ta-logo,html.tt-menu-preview .ta-logo span{color:#203325}html.tt-menu-preview .ta-mobile-menu{z-index:10002}html.tt-menu-preview .ta-hamburger{min-width:44px;min-height:44px;justify-content:center;align-items:center}html.tt-menu-preview{scroll-padding-top:92px}html.tt-menu-preview .ta-logo{color:#203325!important}html.tt-menu-preview .ta-nav .btn-nav-primary{color:#203325;border-color:#50623e}html.tt-menu-preview .ta-mobile-menu{position:fixed;inset:78px 0 auto;max-height:calc(100dvh - 78px);overflow-y:auto;background:#f9f7ee}html.tt-menu-preview .ta-mobile-menu a{color:#203325;border-color:#e4e5da}
+html.tt-menu-preview .ta-nav :focus-visible,html.tt-menu-preview .ta-mobile-menu :focus-visible{outline:2px solid #51623e;outline-offset:3px}
