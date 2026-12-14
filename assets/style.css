@@ -315,3 +315,34 @@ body{font-family:'DM Sans',sans-serif;color:var(--oos-text);background:#fff;}
 /* Keep navigation visible while scrolling */
 html.tt-menu-preview .ta-nav{position:fixed!important;inset:0 0 auto!important;z-index:10001;background:#f9f7ee;box-shadow:0 3px 16px #0002}html.tt-menu-preview .ta-nav a:not(.btn-nav-primary){color:#203325}html.tt-menu-preview .ta-hamburger{color:#203325}html.tt-menu-preview .ta-hamburger span{background:#203325}html.tt-menu-preview .ta-logo,html.tt-menu-preview .ta-logo span{color:#203325}html.tt-menu-preview .ta-mobile-menu{z-index:10002}html.tt-menu-preview .ta-hamburger{min-width:44px;min-height:44px;justify-content:center;align-items:center}html.tt-menu-preview{scroll-padding-top:92px}html.tt-menu-preview .ta-logo{color:#203325!important}html.tt-menu-preview .ta-nav .btn-nav-primary{color:#203325;border-color:#50623e}html.tt-menu-preview .ta-mobile-menu{position:fixed;inset:78px 0 auto;max-height:calc(100dvh - 78px);overflow-y:auto;background:#f9f7ee}html.tt-menu-preview .ta-mobile-menu a{color:#203325;border-color:#e4e5da}
 html.tt-menu-preview .ta-nav :focus-visible,html.tt-menu-preview .ta-mobile-menu :focus-visible{outline:2px solid #51623e;outline-offset:3px}
+
+/* Group website above the contact footer */
+
+#oos-group-bottom{margin:0;padding:clamp(27px,4vw,46px) 16px;background:#f3f6f1;text-align:center;color:#536942;font-family:'DM Sans',Arial,sans-serif}
+#oos-group-bottom .oos-group-inner{width:min(100%,660px);margin-inline:auto}
+#oos-group-bottom h2{margin:0 0 clamp(15px,2.5vw,23px);font:600 clamp(23px,3vw,31px)/1.16 'DM Sans',Arial,sans-serif;color:inherit;letter-spacing:-.025em}
+#oos-group-bottom .oos-group-links{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,2vw,16px)}
+#oos-group-bottom.oos-group-4 .oos-group-links{grid-template-columns:repeat(4,minmax(0,1fr))}
+#oos-group-bottom .oos-group-links li{margin:0;padding:0;min-width:0}
+#oos-group-bottom a{box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;height:100%;min-height:44px;padding:12px 6px;color:#354b2b;text-decoration:none;font-size:15px;line-height:1.25;font-weight:600;background:#fff;border:1px solid #dce4d6;border-radius:12px;transition:background-color .15s,border-color .15s}
+#oos-group-bottom a:hover,#oos-group-bottom a:focus-visible{background:#fbfdf9;border-color:#758767}
+#oos-group-bottom a:focus-visible{outline:2px solid #536942;outline-offset:2px}
+#oos-group-bottom a:hover span:last-child,#oos-group-bottom a:focus-visible span:last-child{text-decoration:underline;text-underline-offset:3px}
+#oos-group-bottom .oos-group-logo{display:grid;place-items:center;width:100%;height:78px;min-width:0}
+#oos-group-bottom img{display:block;width:100%;height:100%;object-fit:contain;max-width:106px;max-height:78px;margin:0;border-radius:0}
+#oos-group-bottom .oos-group-logo-ma img{max-width:104px;max-height:66px}
+#oos-group-bottom .oos-group-logo-tapitas img{max-width:71px;max-height:71px}
+#oos-group-bottom .oos-group-logo-lua img{max-width:76px;max-height:78px}
+@media(max-width:540px){
+  #oos-group-bottom .oos-group-inner{width:min(100%,420px)}
+  #oos-group-bottom .oos-group-links{grid-template-columns:1fr !important;gap:8px}
+  #oos-group-bottom a{display:grid;grid-template-columns:74px 1fr;gap:13px;text-align:left;padding:6px 12px;min-height:66px;font-size:15px}
+  #oos-group-bottom .oos-group-logo{height:52px}
+  #oos-group-bottom img,#oos-group-bottom .oos-group-logo-ma img,#oos-group-bottom .oos-group-logo-tapitas img,#oos-group-bottom .oos-group-logo-lua img{max-height:50px;max-width:74px}
+}
+#oos-group-bottom{background:#f4f6f2!important;color:#354b2b!important;border-top:3px solid #536942}
+#oos-group-bottom h2{color:#354b2b!important} #oos-group-bottom a{background:#fbfdf9!important;color:#354b2b!important;border-color:#bfcbb7!important}
+#oos-group-bottom a:hover,#oos-group-bottom a:focus-visible{background:#ffffff!important;border-color:#536942!important}
+#oos-group-bottom a:focus-visible{outline-color:#354b2b!important}
+#oos-group-bottom .oos-group-links{grid-template-columns:minmax(0,220px);justify-content:center}
+@media(max-width:540px){#oos-group-bottom .oos-group-inner{max-width:354px}}
